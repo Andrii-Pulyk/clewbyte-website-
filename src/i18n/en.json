@@ -66,7 +66,7 @@
     "hero_badge_1": "Works offline",
     "hero_badge_2": "No sign-up",
     "hero_badge_3": "Under 10 MB",
-    "hero_badge_4": "Free, except Floris AI",
+    "hero_badge_4": "Free",
     "hero_video_label": "FloorisPlan: placing a radiator on a wall elevation",
     "hero_qr_title": "Scan to install",
     "hero_qr_note": "Point your phone camera at the code — it opens FloorisPlan on Google Play.",
@@ -82,7 +82,7 @@
     "workflow_step_2_desc": "Dictate dimensions by voice or send them straight from a Bluetooth laser meter. The floor plan and wall elevations build themselves as you go.",
     "workflow_step_3_label": "Step 3",
     "workflow_step_3_title": "Estimate",
-    "workflow_step_3_desc": "Quantities come from your measurements. Add works and materials from the catalog — or simply describe them to Floris AI and confirm the result.",
+    "workflow_step_3_desc": "Quantities come from your measurements. Add works and materials from the catalog — the totals add up by themselves.",
     "workflow_step_4_label": "Step 4",
     "workflow_step_4_title": "Contract",
     "workflow_step_4_desc": "A DOCX contract with client details, scope, and total, with the estimate attached. Walk off site with a signature, not a promise.",
@@ -116,8 +116,6 @@
     "feature_points_desc": "Outlets, switches, ceiling and wall lights, water and drain points, installations with mounting dimensions.",
     "feature_estimate_title": "Construction estimate",
     "feature_estimate_desc": "Works and materials priced straight from the plan. Your own catalog, category totals, PDF export, 52 currencies.",
-    "feature_ai_title": "Floris AI — job assistant",
-    "feature_ai_desc": "Say or type what needs to change: AI fills in the estimate, adds a client, a payment, a task, or a date in the calendar. 10 requests free, 200 requests per month with Pro.",
     "feature_schedule_title": "Job schedule",
     "feature_schedule_desc": "Reserve the dates each job takes, with the client and booking status attached. Overlapping jobs are visible before you promise a start date.",
     "feature_profile_title": "Your professional profile",
@@ -139,8 +137,8 @@
     "pricing_title": "What it costs",
     "pricing_lead": "Every feature is free at this stage",
     "pricing_desc": "Measurements and floor plans, wall elevations, electrical and plumbing, estimates, DOCX contracts, DXF and PDF export, schedule and professional profile — free, with no limits.",
-    "pricing_paid_title": "Only Floris AI is paid",
-    "pricing_paid_desc": "The first 10 assistant requests are free. After that, Pro covers 200 requests per month. Everything else stays free, and supporting development is entirely voluntary.",
+    "pricing_support_title": "Support is voluntary",
+    "pricing_support_desc": "If the app helps you at work, you can support its development with a one-time or monthly payment. It unlocks nothing extra: everything is already available.",
 
     "cta_title": "Available on Google Play",
     "cta_subtitle": "Download FloorisPlan and run your next job from the first measurement to a signed contract.",
@@ -165,7 +163,7 @@
     "meta_description": "Privacy Policy for the FloorisPlan application — DABUDINWEST Sp. z o.o.",
     "h1": "Privacy Policy",
     "lang_switch_text": "Русская версия →",
-    "last_updated": "Last updated: November 20, 2026"
+    "last_updated": "Last updated: December 21, 2026"
   },
 
   "terms": {

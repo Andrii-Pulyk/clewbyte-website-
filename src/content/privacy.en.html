@@ -58,10 +58,11 @@
     <li>Project photos, if added by the user</li>
 </ul>
 
-<h3>2.5. Client Data in a Project Card</h3>
+<h3>2.5. Client and Subcontractor Data</h3>
 <p>A user may voluntarily add their client's name, phone number, email address, PESEL national identification number, and residential address to a project card. This data is stored in the Application's protected storage on the device and is used to manage the project, contact the client, and generate documents locally. For a client that is a company, the card holds the company name, its representative, NIP, and address instead.</p>
 <p><strong>Floris AI does not receive these fields and cannot read, add, or modify them.</strong> The client's name, phone number, email address, PESEL, and residential address are not sent to OpenRouter or AI model providers. Client names and phone numbers stored in schedule entries are also excluded from AI context.</p>
 <p>The user is responsible for having a lawful basis to enter another person's data and for meeting any applicable duty to inform that person. Personal client data should not be entered into free-text tasks, notes, schedule period titles, or Floris AI commands, because such text may be sent to the AI service as described in Section 2.7.</p>
+<p>If you chose the "I am a company" role, you may also keep a list of subcontractors: name or company name, phone number, NIP, address, number and date of the framework agreement, and VAT details. The works handed to subcontractors and their prices, orders, annexes to them, and the payments you record are stored with it. This data is stored in the Application's protected storage on the device and is used to manage the project and generate documents locally. Only the people you send the documents to receive them. Floris AI does not receive subcontractor data. You can remove a subcontractor from the list; orders already issued keep their details until you delete the order or clear the Application data.</p>
 
 <h3>2.6. Voice Input (RECORD_AUDIO)</h3>
 <p>The Application requests the RECORD_AUDIO permission for voice-controlled drawing and estimating. Recognition is performed by the system speech recognition service selected or provided by the device; depending on its settings, the audio stream may be transmitted to that service provider. The Application does not save audio recordings. The user can opt out of voice input and use manual input instead.</p>
@@ -78,7 +79,7 @@
     <li>the contract settings of the project: the contract number and place, and whether the contract document exists. Floris can create the contract document at your request, but does not receive its contents;</li>
     <li>where invoices are available in the Application: the project's invoice draft (positions, dates, amounts) and the numbers, dates, amounts and statuses of issued invoices, without the buyer's data.</li>
 </ul>
-<p><strong>Floris AI does not receive client or counterparty details.</strong> Names, phone numbers, email addresses, residential addresses, PESEL and NIP from client cards, and client names and phone numbers stored in calendar periods, are never sent to OpenRouter or AI model providers, and Floris cannot read, add or change them. No audio and no photos are sent; only the recognized text of a voice command is transmitted.</p>
+<p><strong>Floris AI does not receive client or counterparty details.</strong> Names, phone numbers, email addresses, residential addresses, PESEL and NIP from client cards and the list of subcontractors, and client names and phone numbers stored in calendar periods, are never sent to OpenRouter or AI model providers, and Floris cannot read, add or change them. No audio and no photos are sent; only the recognized text of a voice command is transmitted.</p>
 <p>OpenRouter routes the request to a selected AI model provider. Processing by OpenRouter and model providers is governed by their terms and policies; see the <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener noreferrer">OpenRouter Privacy Policy</a>. The conversation history and Floris's memory are stored only on your device; the Company does not keep them on its own servers.</p>
 
 <h3>2.8. Google Play Billing (Purchases)</h3>
@@ -101,7 +102,7 @@
 <p>The log leaves the device only when you send it yourself: it is attached to the letter that opens in your mail app when you choose Settings → "Contact us" → "Report a problem", and you can send it to an app of your choice with Settings → "About" → "Send log". Before sending, you see the attachment and can remove it. We use letters to support and the attached logs only to answer you and to find and fix errors, on the basis of our legitimate interest (Art. 6(1)(f) GDPR).</p>
 
 <h3>2.14. Company Lookup by NIP</h3>
-<p>Next to a NIP field (for example, in your profile and in the card of a client that is a company), the Application offers a search button. Only when you tap it, the Application sends the entered NIP and today's date over an encrypted connection to the public register of VAT taxpayers (the "white list") of the Polish Ministry of Finance, wl-api.mf.gov.pl. As with any internet request, the register's server also sees the device's IP address. The register returns the public details of the company, its name and address, which the Application fills into the form; you can correct or delete them before saving. No other data is sent, the request is not linked to you or your projects, and we do not receive it. The Ministry of Finance processes the request under its own rules.</p>
+<p>Next to a NIP field (for example, in your profile, in the card of a client that is a company, and for a subcontractor), the Application offers a search button. Only when you tap it, the Application sends the entered NIP and today's date over an encrypted connection to the public register of VAT taxpayers (the "white list") of the Polish Ministry of Finance, wl-api.mf.gov.pl. As with any internet request, the register's server also sees the device's IP address. The register returns the public details of the company, its name and address, which the Application fills into the form; you can correct or delete them before saving. No other data is sent, the request is not linked to you or your projects, and we do not receive it. The Ministry of Finance processes the request under its own rules.</p>
 
 <h2>3. Purposes of Data Processing</h2>
 <p>We process your data for the following purposes:</p>
@@ -136,7 +137,7 @@
 <h2>6. Data Retention</h2>
 <p>We retain your personal data for as long as necessary for the purposes described in this Policy:</p>
 <ul>
-    <li>User profile, project, and client-card data — stored locally until the user deletes the relevant data, clears Application data, or uninstalls the Application; copies may remain in Android system backup as described in Section 2.12</li>
+    <li>User profile, project, client-card, and subcontractor data — stored locally until the user deletes the relevant data, clears Application data, or uninstalls the Application; copies may remain in Android system backup as described in Section 2.12</li>
     <li>AI request content — processed by OpenRouter and the selected model provider under their applicable retention settings and policies</li>
     <li>Floris conversation history — on the device until you clear the Application data or uninstall it; Floris memory — until you delete the facts in Settings → "What Floris remembers", clear the Application data or uninstall it, and it may also be included in Android system backup as described in Section 2.12</li>
     <li>Analytics data — up to 26 months (default Firebase Analytics settings)</li>
@@ -150,7 +151,7 @@
 <ul>
     <li><strong>Right of access</strong> — to obtain information about your data that we process</li>
     <li><strong>Right to rectification</strong> — to correct inaccurate or incomplete data</li>
-    <li><strong>Right to erasure</strong> — delete a client or individual project in the Application, or delete all local data by clearing Application data or uninstalling it; system backups can be managed through Android and Google Account settings</li>
+    <li><strong>Right to erasure</strong> — delete a client, subcontractor, or individual project in the Application, or delete all local data by clearing Application data or uninstalling it; system backups can be managed through Android and Google Account settings</li>
     <li><strong>Right to restriction of processing</strong> — to restrict data processing</li>
     <li><strong>Right to data portability</strong> — to receive your data in a machine-readable format</li>
     <li><strong>Right to object</strong> — to object to data processing based on legitimate interest</li>

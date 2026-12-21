@@ -66,7 +66,7 @@
     "hero_badge_1": "Działa offline",
     "hero_badge_2": "Bez rejestracji",
     "hero_badge_3": "Poniżej 10 MB",
-    "hero_badge_4": "Za darmo, poza Floris AI",
+    "hero_badge_4": "Za darmo",
     "hero_video_label": "FloorisPlan: umieszczanie grzejnika na rozwinięciu ściany",
     "hero_qr_title": "Zeskanuj, aby zainstalować",
     "hero_qr_note": "Skieruj aparat telefonu na kod — otworzy się FloorisPlan w Google Play.",
@@ -82,7 +82,7 @@
     "workflow_step_2_desc": "Podyktuj wymiary głosem albo prześlij je prosto z dalmierza laserowego przez Bluetooth. Rzut i rozwinięcia ścian powstają same, w trakcie pomiaru.",
     "workflow_step_3_label": "Krok 3",
     "workflow_step_3_title": "Kosztorys",
-    "workflow_step_3_desc": "Obmiary biorą się z Twojego pomiaru. Dodaj roboty i materiały z katalogu — albo po prostu opisz je Floris AI i zatwierdź wynik.",
+    "workflow_step_3_desc": "Obmiary biorą się z Twojego pomiaru. Dodaj roboty i materiały z katalogu — sumy policzą się same.",
     "workflow_step_4_label": "Krok 4",
     "workflow_step_4_title": "Umowa",
     "workflow_step_4_desc": "Umowa w DOCX z danymi klienta, zakresem prac i kwotą, z kosztorysem w załączniku. Wychodzisz z obiektu z podpisem, a nie z obietnicą.",
@@ -116,8 +116,6 @@
     "feature_points_desc": "Gniazdka, włączniki, oświetlenie sufitowe i ścienne, punkty wody i odpływu, urządzenia z wymiarami montażowymi.",
     "feature_estimate_title": "Kosztorys budowlany",
     "feature_estimate_desc": "Roboty i materiały wyceniane wprost z rzutu. Własny katalog, podsumowania kategorii, eksport PDF, 52 waluty.",
-    "feature_ai_title": "Floris AI — asystent zlecenia",
-    "feature_ai_desc": "Powiedz lub napisz, co ma się zmienić: AI uzupełni kosztorys, doda klienta, płatność, zadanie albo termin w kalendarzu. 10 zapytań za darmo, 200 zapytań miesięcznie w Pro.",
     "feature_schedule_title": "Harmonogram prac",
     "feature_schedule_desc": "Rezerwuj terminy każdego zlecenia razem z klientem i statusem rezerwacji. Nakładające się terminy widzisz, zanim obiecasz start.",
     "feature_profile_title": "Twój profil zawodowy",
@@ -139,8 +137,8 @@
     "pricing_title": "Ile to kosztuje",
     "pricing_lead": "Na tym etapie wszystkie funkcje są darmowe",
     "pricing_desc": "Pomiary i rzuty, rozwinięcia ścian, elektryka i hydraulika, kosztorysy, umowy DOCX, eksport DXF i PDF, harmonogram i profil zawodowy — za darmo, bez limitów.",
-    "pricing_paid_title": "Płatne jest tylko Floris AI",
-    "pricing_paid_desc": "Pierwsze 10 zapytań do asystenta jest bezpłatnych. Potem Pro obejmuje 200 zapytań miesięcznie. Reszta pozostaje darmowa, a wsparcie rozwoju jest całkowicie dobrowolne.",
+    "pricing_support_title": "Wsparcie jest dobrowolne",
+    "pricing_support_desc": "Jeśli aplikacja pomaga Ci w pracy, możesz wesprzeć jej rozwój jednorazową lub miesięczną wpłatą. Nie odblokowuje to dodatkowych funkcji: wszystko jest już dostępne.",
 
     "cta_title": "Dostępna w Google Play",
     "cta_subtitle": "Pobierz FloorisPlan i poprowadź kolejne zlecenie od pierwszego pomiaru do podpisanej umowy.",
@@ -171,6 +169,6 @@
     "title": "Polityka prywatności — FloorisPlan",
     "meta_description": "Polityka prywatności aplikacji FloorisPlan — DABUDINWEST Sp. z o.o.",
     "h1": "Polityka prywatności",
-    "last_updated": "Ostatnia aktualizacja: 20 listopada 2026 r."
+    "last_updated": "Ostatnia aktualizacja: 21 grudnia 2026 r."
   }
 }
